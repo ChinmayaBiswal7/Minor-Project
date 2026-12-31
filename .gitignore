@@ -1,9 +1,15 @@
 # Internal local skill notice logs
 .licenses/
 
-# Large / restricted raw datasets (download links are in README.md)
-# - Paper 2 Saliency4ASD (800 MB): UsageAgreement.txt prohibits third-party redistribution
+# Paper 2 raw dataset (800 MB): UsageAgreement.txt explicitly prohibits third-party public redistribution
+# Download directly from official Zenodo DOI: https://doi.org/10.5281/zenodo.2647418
 Paper_2/datasets/2A_Saliency4ASD/
 
-# - Paper 3 Kaggle-Autism (285 MB, nested .git repo): public mirror at https://github.com/mm909/Kaggle-Autism
-Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/
+# Paper 3 duplicate copies and repo scripts (only the exact train/valid/test 3,014-image split is pushed)
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/consolidated/
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/cleanData/
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/MLEXPS/
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/models/
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/reference/
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/*.py
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/.gitattributes

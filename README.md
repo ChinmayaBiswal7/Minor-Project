@@ -2,10 +2,10 @@
 
 Three verified **≤ 7 page** research papers on **Autism Spectrum Disorder (ASD)** using publicly available datasets, complete with structured breakdowns, Excel-ready `.csv` files, column dictionaries, and author-vs-dataset verification.
 
-> **Note on large / restricted datasets in this repo:**
+> **Note on datasets in this repo:**
 > - **Paper 1 datasets** (all 4 tabular files — `0.77 MB`) are **included directly** in `Paper_1/datasets/`.
-> - **Paper 2 raw dataset** (`Saliency4ASD`, `800 MB`) is **excluded** from Git because its `UsageAgreement.txt` prohibits third-party public redistribution and it exceeds practical Git repo size. Its summary CSVs are included, and you can download the raw dataset from the official Zenodo DOI below.
-> - **Paper 3 raw image repository** (`Kaggle-Autism`, `285 MB`, nested Git repo) is **excluded** from Git to avoid a bloated repo / nested gitlink. Its split-summary & 3,014-row image catalog CSVs are included, and you can clone the exact source repo directly from GitHub below.
+> - **Paper 2 raw dataset** (`Saliency4ASD`, `800 MB`) is **excluded** from this public repo because its `UsageAgreement.txt` prohibits third-party public redistribution (and it is near GitHub's 1 GB soft limit). Its summary CSVs are included, and you can download the raw dataset from the official Zenodo DOI below.
+> - **Paper 3 images** (all **3,014 facial images** — `train: 2,654`, `valid: 80`, `test: 280`, `95.55 MB`) are **included directly** under `Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/`. (Duplicate `consolidated/` & unused `cleanData/` folders are excluded.)
 
 ## Quick Overview
 
