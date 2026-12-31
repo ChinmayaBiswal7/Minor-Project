@@ -1,0 +1,301 @@
+Image_ID,Stimulus_File,ASD_Fixations,ASD_Avg_Duration_ms,TD_Fixations,TD_Avg_Duration_ms,Has_ASD_HeatMap,Has_TD_HeatMap,Has_ASD_FixMap,Has_TD_FixMap,Object_Labels
+1,1.png,160,231.8,116,337.7,Yes,Yes,Yes,Yes,"face, people"
+2,2.png,139,219.4,98,450.2,Yes,Yes,Yes,Yes,"face, hand, people"
+3,3.png,149,182.5,107,343.7,Yes,Yes,Yes,Yes,"face, hand, people"
+4,4.png,118,302.7,117,402.3,Yes,Yes,Yes,Yes,"object, text"
+5,5.png,110,221.2,83,428.1,Yes,Yes,Yes,Yes,face
+6,6.png,119,199.3,105,442.4,Yes,Yes,Yes,Yes,"animal, object"
+7,7.png,142,196.4,111,493.3,Yes,Yes,Yes,Yes,face
+8,8.png,150,199.9,124,524.2,Yes,Yes,Yes,Yes,animal
+9,9.png,155,238.3,135,277.4,Yes,Yes,Yes,Yes,building
+10,10.png,137,204.1,102,371.1,Yes,Yes,Yes,Yes,"face, hand, people, people background, text"
+11,11.png,168,257.1,117,360.5,Yes,Yes,Yes,Yes,plant
+12,12.png,141,243.2,98,393.7,Yes,Yes,Yes,Yes,
+13,13.png,121,246.6,104,372.6,Yes,Yes,Yes,Yes,animal
+14,14.png,121,213.5,120,341.1,Yes,Yes,Yes,Yes,"face, object, people, plant"
+15,15.png,150,239.6,94,437.7,Yes,Yes,Yes,Yes,animal
+16,16.png,152,265.5,105,335.2,Yes,Yes,Yes,Yes,"face, hand, people"
+17,17.png,173,249.4,119,336.1,Yes,Yes,Yes,Yes,"animal, object, people, people group"
+18,18.png,125,243.5,87,331.9,Yes,Yes,Yes,Yes,animal
+19,19.png,114,212.3,107,259.7,Yes,Yes,Yes,Yes,"hand, people"
+20,20.png,153,199.9,110,446.2,Yes,Yes,Yes,Yes,animal
+21,21.png,130,265.3,117,344.3,Yes,Yes,Yes,Yes,
+22,22.png,102,310.7,116,265.5,Yes,Yes,Yes,Yes,animal
+23,23.png,134,276.7,126,394.0,Yes,Yes,Yes,Yes,"face, hand, people"
+24,24.png,142,215.5,124,286.9,Yes,Yes,Yes,Yes,"face, people"
+25,25.png,94,242.7,105,298.0,Yes,Yes,Yes,Yes,animal
+26,26.png,91,247.3,110,360.2,Yes,Yes,Yes,Yes,animal
+27,27.png,119,257.7,123,320.6,Yes,Yes,Yes,Yes,object
+28,28.png,172,257.5,140,303.3,Yes,Yes,Yes,Yes,"car, face"
+29,29.png,158,215.6,133,286.3,Yes,Yes,Yes,Yes,"face, hand, people"
+30,30.png,135,211.7,120,282.3,Yes,Yes,Yes,Yes,"face, people"
+31,31.png,120,268.3,116,329.4,Yes,Yes,Yes,Yes,animal
+32,32.png,128,228.6,122,292.7,Yes,Yes,Yes,Yes,"building, ship"
+33,33.png,156,240.2,110,353.6,Yes,Yes,Yes,Yes,"object, text"
+34,34.png,132,249.2,104,349.5,Yes,Yes,Yes,Yes,"face, people"
+35,35.png,111,206.6,93,274.2,Yes,Yes,Yes,Yes,"face, hand, people"
+36,36.png,130,179.7,103,303.9,Yes,Yes,Yes,Yes,people
+37,37.png,164,315.9,150,261.7,Yes,Yes,Yes,Yes,"building, car"
+38,38.png,155,318.5,128,353.5,Yes,Yes,Yes,Yes,"animal, face, people"
+39,39.png,143,282.3,149,227.1,Yes,Yes,Yes,Yes,"face, object"
+40,40.png,148,285.6,121,310.7,Yes,Yes,Yes,Yes,animal
+41,41.png,146,307.6,130,239.0,Yes,Yes,Yes,Yes,"face, people, people group"
+42,42.png,147,345.7,124,273.0,Yes,Yes,Yes,Yes,"face, people"
+43,43.png,132,307.0,95,379.4,Yes,Yes,Yes,Yes,"animal, object"
+44,44.png,144,291.9,112,319.9,Yes,Yes,Yes,Yes,"building, car, object"
+45,45.png,162,302.5,112,363.9,Yes,Yes,Yes,Yes,"building, ship"
+46,46.png,173,307.7,118,329.0,Yes,Yes,Yes,Yes,"object, people group"
+47,47.png,142,268.0,112,357.3,Yes,Yes,Yes,Yes,plant
+48,48.png,158,257.8,92,422.1,Yes,Yes,Yes,Yes,"face, people"
+49,49.png,161,300.5,123,354.6,Yes,Yes,Yes,Yes,"animal, object, people"
+50,50.png,149,313.7,137,347.4,Yes,Yes,Yes,Yes,people
+51,51.png,145,279.4,124,390.7,Yes,Yes,Yes,Yes,"face, people"
+52,52.png,148,248.6,169,259.2,Yes,Yes,Yes,Yes,"object, text"
+53,53.png,132,255.6,88,362.3,Yes,Yes,Yes,Yes,"face, hand, object, people"
+54,54.png,114,248.9,105,289.4,Yes,Yes,Yes,Yes,"face, object, text"
+55,55.png,141,269.4,105,407.4,Yes,Yes,Yes,Yes,hand
+56,56.png,125,238.7,124,296.3,Yes,Yes,Yes,Yes,"face, people"
+57,57.png,118,307.2,126,322.2,Yes,Yes,Yes,Yes,"animal, face, people"
+58,58.png,137,274.4,117,341.4,Yes,Yes,Yes,Yes,people
+59,59.png,154,213.8,118,280.0,Yes,Yes,Yes,Yes,"face, object, people"
+60,60.png,131,267.6,104,297.1,Yes,Yes,Yes,Yes,people
+61,61.png,129,297.6,118,361.5,Yes,Yes,Yes,Yes,animal
+62,62.png,145,283.4,116,333.1,Yes,Yes,Yes,Yes,"building, object"
+63,63.png,130,258.4,114,336.0,Yes,Yes,Yes,Yes,"hand, object, people"
+64,64.png,92,360.9,95,304.0,Yes,Yes,Yes,Yes,"face, people"
+65,65.png,130,221.8,117,383.5,Yes,Yes,Yes,Yes,face
+66,66.png,115,254.4,103,432.6,Yes,Yes,Yes,Yes,
+67,67.png,142,243.8,123,342.3,Yes,Yes,Yes,Yes,plane
+68,68.png,139,284.9,75,466.7,Yes,Yes,Yes,Yes,"face, hand, people"
+69,69.png,108,230.8,95,278.0,Yes,Yes,Yes,Yes,"face, people"
+70,70.png,121,294.4,81,422.4,Yes,Yes,Yes,Yes,face
+71,71.png,146,273.0,110,279.5,Yes,Yes,Yes,Yes,
+72,72.png,176,260.9,111,304.0,Yes,Yes,Yes,Yes,car
+73,73.png,108,307.0,155,246.1,Yes,Yes,Yes,Yes,object
+74,74.png,96,321.8,120,300.8,Yes,Yes,Yes,Yes,"car, people group"
+75,75.png,93,268.9,130,343.5,Yes,Yes,Yes,Yes,"people, people group, plane"
+76,76.png,122,285.1,122,286.4,Yes,Yes,Yes,Yes,"building, car"
+77,77.png,109,273.9,112,328.8,Yes,Yes,Yes,Yes,food
+78,78.png,120,299.2,120,319.7,Yes,Yes,Yes,Yes,building
+79,79.png,98,312.0,119,351.1,Yes,Yes,Yes,Yes,object
+80,80.png,83,309.4,148,293.1,Yes,Yes,Yes,Yes,object
+81,81.png,93,316.3,117,311.6,Yes,Yes,Yes,Yes,building
+82,82.png,76,259.5,93,440.8,Yes,Yes,Yes,Yes,"animal, object, people"
+83,83.png,84,307.9,117,307.6,Yes,Yes,Yes,Yes,"building, people"
+84,84.png,89,223.4,101,326.1,Yes,Yes,Yes,Yes,object
+85,85.png,92,245.0,139,270.8,Yes,Yes,Yes,Yes,plane
+86,86.png,86,268.7,100,334.8,Yes,Yes,Yes,Yes,animal
+87,87.png,85,230.8,119,312.9,Yes,Yes,Yes,Yes,people
+88,88.png,89,260.0,130,269.7,Yes,Yes,Yes,Yes,train
+89,89.png,111,260.9,117,306.5,Yes,Yes,Yes,Yes,car
+90,90.png,108,298.9,143,271.6,Yes,Yes,Yes,Yes,"car, object"
+91,91.png,104,280.2,116,313.9,Yes,Yes,Yes,Yes,"face, hand"
+92,92.png,85,258.4,108,346.1,Yes,Yes,Yes,Yes,"face, people"
+93,93.png,91,224.8,104,364.8,Yes,Yes,Yes,Yes,"face, hand, people"
+94,94.png,89,300.4,106,317.0,Yes,Yes,Yes,Yes,"animal, plant"
+95,95.png,105,235.9,149,255.6,Yes,Yes,Yes,Yes,"car, text"
+96,96.png,79,203.0,121,287.4,Yes,Yes,Yes,Yes,animal
+97,97.png,58,215.8,82,470.3,Yes,Yes,Yes,Yes,animal
+98,98.png,46,339.1,113,292.0,Yes,Yes,Yes,Yes,animal
+99,99.png,61,228.6,98,350.7,Yes,Yes,Yes,Yes,"face, people"
+100,100.png,51,380.1,106,372.3,Yes,Yes,Yes,Yes,"animal, plant"
+101,101.png,63,488.8,150,264.7,Yes,Yes,Yes,Yes,"building, object, people group"
+102,102.png,61,508.4,129,269.4,Yes,Yes,Yes,Yes,"building, car, object, plant"
+103,103.png,62,416.7,117,338.3,Yes,Yes,Yes,Yes,building
+104,104.png,64,388.1,112,249.0,Yes,Yes,Yes,Yes,animal
+105,105.png,76,215.1,92,320.4,Yes,Yes,Yes,Yes,
+106,106.png,84,292.4,108,394.8,Yes,Yes,Yes,Yes,object
+107,107.png,103,280.4,110,332.1,Yes,Yes,Yes,Yes,train
+108,108.png,79,256.5,109,286.8,Yes,Yes,Yes,Yes,"face, hand, people"
+109,109.png,92,273.5,110,385.2,Yes,Yes,Yes,Yes,"face, hand, people"
+110,110.png,96,286.4,131,313.4,Yes,Yes,Yes,Yes,animal
+111,111.png,71,325.0,99,379.1,Yes,Yes,Yes,Yes,"hand, people"
+112,112.png,87,290.7,118,310.4,Yes,Yes,Yes,Yes,"building, people"
+113,113.png,88,300.6,114,468.0,Yes,Yes,Yes,Yes,ship
+114,114.png,91,321.4,101,586.0,Yes,Yes,Yes,Yes,ship
+115,115.png,86,309.0,111,466.8,Yes,Yes,Yes,Yes,"face, people"
+116,116.png,70,252.6,133,360.3,Yes,Yes,Yes,Yes,"face, hand, people"
+117,117.png,74,250.0,114,359.4,Yes,Yes,Yes,Yes,"face, hand, people"
+118,118.png,98,291.8,107,333.8,Yes,Yes,Yes,Yes,"face, hand, people"
+119,119.png,85,304.3,143,279.4,Yes,Yes,Yes,Yes,"face, text"
+120,120.png,63,367.6,110,410.8,Yes,Yes,Yes,Yes,animal
+121,121.png,65,238.4,126,329.4,Yes,Yes,Yes,Yes,"face, people"
+122,122.png,78,244.2,133,337.0,Yes,Yes,Yes,Yes,people
+123,123.png,106,266.9,152,246.0,Yes,Yes,Yes,Yes,animal
+124,124.png,94,208.2,105,310.5,Yes,Yes,Yes,Yes,animal
+125,125.png,88,243.9,151,245.8,Yes,Yes,Yes,Yes,food
+126,126.png,88,250.5,112,318.6,Yes,Yes,Yes,Yes,text
+127,127.png,94,211.1,108,352.7,Yes,Yes,Yes,Yes,"face, people"
+128,128.png,93,240.6,132,260.8,Yes,Yes,Yes,Yes,object
+129,129.png,71,258.8,117,293.5,Yes,Yes,Yes,Yes,
+130,130.png,98,275.2,141,273.3,Yes,Yes,Yes,Yes,building
+131,131.png,92,320.4,121,300.6,Yes,Yes,Yes,Yes,food
+132,132.png,96,283.2,104,290.7,Yes,Yes,Yes,Yes,"face, people, text"
+133,133.png,82,288.5,90,398.9,Yes,Yes,Yes,Yes,plant
+134,134.png,67,275.4,100,281.6,Yes,Yes,Yes,Yes,"animal, people"
+135,135.png,63,306.9,149,233.8,Yes,Yes,Yes,Yes,animal
+136,136.png,94,280.3,102,313.8,Yes,Yes,Yes,Yes,text
+137,137.png,97,357.0,113,310.6,Yes,Yes,Yes,Yes,"building, face, people"
+138,138.png,89,306.5,79,518.4,Yes,Yes,Yes,Yes,"face, hand, people"
+139,139.png,72,396.4,85,416.2,Yes,Yes,Yes,Yes,"animal, face, object"
+140,140.png,80,304.0,86,481.2,Yes,Yes,Yes,Yes,people
+141,141.png,95,290.3,138,251.7,Yes,Yes,Yes,Yes,"food, hand, people"
+142,142.png,88,221.4,82,400.8,Yes,Yes,Yes,Yes,"face, people"
+143,143.png,85,205.8,136,242.5,Yes,Yes,Yes,Yes,food
+144,144.png,79,221.2,104,390.4,Yes,Yes,Yes,Yes,"car, people"
+145,145.png,107,281.1,91,334.1,Yes,Yes,Yes,Yes,object
+146,146.png,112,299.8,156,240.2,Yes,Yes,Yes,Yes,"object, people group"
+147,147.png,100,281.1,95,303.2,Yes,Yes,Yes,Yes,"object, text"
+148,148.png,93,341.0,99,336.6,Yes,Yes,Yes,Yes,animal
+149,149.png,89,312.1,95,361.6,Yes,Yes,Yes,Yes,"hand, people"
+150,150.png,112,300.6,90,320.2,Yes,Yes,Yes,Yes,"food, people"
+151,151.png,105,267.0,90,350.1,Yes,Yes,Yes,Yes,"face, people"
+152,152.png,100,237.4,106,311.8,Yes,Yes,Yes,Yes,"face, hand, people"
+153,153.png,97,262.9,100,322.6,Yes,Yes,Yes,Yes,object
+154,154.png,92,297.6,125,247.6,Yes,Yes,Yes,Yes,plane
+155,155.png,113,237.0,100,316.7,Yes,Yes,Yes,Yes,animal
+156,156.png,101,263.8,86,351.1,Yes,Yes,Yes,Yes,animal
+157,157.png,112,258.2,68,436.8,Yes,Yes,Yes,Yes,people group
+158,158.png,110,249.5,69,724.4,Yes,Yes,Yes,Yes,"car, text"
+159,159.png,91,264.8,100,332.6,Yes,Yes,Yes,Yes,"animal, people group"
+160,160.png,96,319.2,106,298.1,Yes,Yes,Yes,Yes,people
+161,161.png,111,282.5,139,269.5,Yes,Yes,Yes,Yes,"face, people"
+162,162.png,75,296.2,102,309.1,Yes,Yes,Yes,Yes,"face, hand, people"
+163,163.png,86,232.1,98,340.3,Yes,Yes,Yes,Yes,car
+164,164.png,64,261.8,93,353.9,Yes,Yes,Yes,Yes,animal
+165,165.png,63,309.3,108,353.2,Yes,Yes,Yes,Yes,plant
+166,166.png,87,328.0,142,301.4,Yes,Yes,Yes,Yes,plant
+167,167.png,93,319.9,96,400.2,Yes,Yes,Yes,Yes,"face, hand, people"
+168,168.png,51,338.8,102,452.6,Yes,Yes,Yes,Yes,plant
+169,169.png,77,281.3,108,389.4,Yes,Yes,Yes,Yes,"object, text"
+170,170.png,89,319.6,106,347.7,Yes,Yes,Yes,Yes,plant
+171,171.png,99,246.5,110,269.5,Yes,Yes,Yes,Yes,"face, people, text"
+172,172.png,95,318.2,118,274.9,Yes,Yes,Yes,Yes,people
+173,173.png,84,245.6,105,304.9,Yes,Yes,Yes,Yes,"face, people"
+174,174.png,89,258.9,129,292.9,Yes,Yes,Yes,Yes,"face, hand, people"
+175,175.png,122,289.4,130,306.4,Yes,Yes,Yes,Yes,plant
+176,176.png,114,254.9,118,260.5,Yes,Yes,Yes,Yes,"face, hand, people"
+177,177.png,104,297.0,118,313.8,Yes,Yes,Yes,Yes,"face, people"
+178,178.png,89,277.5,109,261.4,Yes,Yes,Yes,Yes,"animal, people"
+179,179.png,80,206.6,131,258.5,Yes,Yes,Yes,Yes,food
+180,180.png,78,243.4,119,314.3,Yes,Yes,Yes,Yes,animal
+181,181.png,63,291.9,129,300.2,Yes,Yes,Yes,Yes,"animal, plant"
+182,182.png,68,349.3,122,315.8,Yes,Yes,Yes,Yes,"face, hand, people"
+183,183.png,84,343.2,131,279.4,Yes,Yes,Yes,Yes,"object, people group"
+184,184.png,96,259.9,121,263.1,Yes,Yes,Yes,Yes,building
+185,185.png,101,278.6,150,277.8,Yes,Yes,Yes,Yes,plant
+186,186.png,95,276.9,138,222.6,Yes,Yes,Yes,Yes,"animal, face, hand"
+187,187.png,97,287.7,142,252.2,Yes,Yes,Yes,Yes,"face, people"
+188,188.png,103,254.7,116,296.3,Yes,Yes,Yes,Yes,"face, people, text"
+189,189.png,102,314.2,97,267.9,Yes,Yes,Yes,Yes,"car, people group"
+190,190.png,93,313.0,135,252.1,Yes,Yes,Yes,Yes,"building, object"
+191,191.png,112,272.8,110,315.7,Yes,Yes,Yes,Yes,animal
+192,192.png,105,263.5,124,290.3,Yes,Yes,Yes,Yes,"building, car, object, plant"
+193,193.png,126,279.2,151,297.6,Yes,Yes,Yes,Yes,"object, people group, plant"
+194,194.png,94,351.8,152,226.1,Yes,Yes,Yes,Yes,"animal, building, car, object, people, people group, text"
+195,195.png,82,320.7,140,286.8,Yes,Yes,Yes,Yes,object
+196,196.png,102,251.8,150,212.0,Yes,Yes,Yes,Yes,object
+197,197.png,92,295.5,123,241.7,Yes,Yes,Yes,Yes,"building, plant"
+198,198.png,85,292.5,118,286.0,Yes,Yes,Yes,Yes,object
+199,199.png,91,287.9,120,272.5,Yes,Yes,Yes,Yes,"building, plant"
+200,200.png,95,334.1,138,303.9,Yes,Yes,Yes,Yes,"object, people"
+201,201.png,77,318.6,120,332.8,Yes,Yes,Yes,Yes,plant
+202,202.png,109,218.7,110,262.8,Yes,Yes,Yes,Yes,"face, hand, people"
+203,203.png,84,209.0,86,374.5,Yes,Yes,Yes,Yes,"face, people"
+204,204.png,95,239.1,96,286.9,Yes,Yes,Yes,Yes,"face, people"
+205,205.png,82,363.0,115,335.0,Yes,Yes,Yes,Yes,"face, hand, people"
+206,206.png,76,179.9,100,286.0,Yes,Yes,Yes,Yes,"face, hand"
+207,207.png,86,186.9,85,264.9,Yes,Yes,Yes,Yes,"face, people"
+208,208.png,89,185.3,91,342.4,Yes,Yes,Yes,Yes,car
+209,209.png,94,166.1,101,311.7,Yes,Yes,Yes,Yes,"face, people"
+210,210.png,87,242.9,107,296.6,Yes,Yes,Yes,Yes,"face, hand, people"
+211,211.png,74,270.5,97,457.6,Yes,Yes,Yes,Yes,"building, ship"
+212,212.png,76,234.5,84,417.6,Yes,Yes,Yes,Yes,"face, hand, people"
+213,213.png,90,230.3,105,312.5,Yes,Yes,Yes,Yes,"object, people group"
+214,214.png,86,249.8,108,331.7,Yes,Yes,Yes,Yes,"face, food, people"
+215,215.png,92,209.3,98,296.2,Yes,Yes,Yes,Yes,"face, object, people"
+216,216.png,97,277.3,120,295.4,Yes,Yes,Yes,Yes,"face, object, people, people background"
+217,217.png,62,210.5,96,339.1,Yes,Yes,Yes,Yes,"face, hand, people"
+218,218.png,86,278.6,100,326.4,Yes,Yes,Yes,Yes,animal
+219,219.png,64,201.1,113,310.6,Yes,Yes,Yes,Yes,animal
+220,220.png,74,284.6,85,342.5,Yes,Yes,Yes,Yes,animal
+221,221.png,72,182.4,111,294.2,Yes,Yes,Yes,Yes,plant
+222,222.png,93,272.4,103,381.1,Yes,Yes,Yes,Yes,"face, hand, people"
+223,223.png,99,261.5,116,305.1,Yes,Yes,Yes,Yes,"face, object, people"
+224,224.png,101,288.2,126,289.9,Yes,Yes,Yes,Yes,car
+225,225.png,77,290.1,114,309.4,Yes,Yes,Yes,Yes,"face, hand, people, people background"
+226,226.png,85,210.9,115,296.5,Yes,Yes,Yes,Yes,face
+227,227.png,68,236.8,118,331.3,Yes,Yes,Yes,Yes,"object, plant"
+228,228.png,77,184.2,129,264.9,Yes,Yes,Yes,Yes,"face, people"
+229,229.png,92,209.2,157,259.9,Yes,Yes,Yes,Yes,"face, people, text"
+230,230.png,82,193.3,119,299.6,Yes,Yes,Yes,Yes,face
+231,231.png,70,257.1,119,300.5,Yes,Yes,Yes,Yes,"face, people, people background"
+232,232.png,67,275.7,150,261.2,Yes,Yes,Yes,Yes,ship
+233,233.png,69,157.8,129,271.8,Yes,Yes,Yes,Yes,face
+234,234.png,72,201.1,137,259.5,Yes,Yes,Yes,Yes,"face, object, people, people background"
+235,235.png,70,246.3,131,259.0,Yes,Yes,Yes,Yes,"face, people"
+236,236.png,61,195.0,117,307.3,Yes,Yes,Yes,Yes,"face, people"
+237,237.png,76,282.7,129,304.1,Yes,Yes,Yes,Yes,people group
+238,238.png,86,230.1,125,272.1,Yes,Yes,Yes,Yes,"face, object, people"
+239,239.png,66,237.0,135,278.4,Yes,Yes,Yes,Yes,"building, people"
+240,240.png,66,240.9,135,262.5,Yes,Yes,Yes,Yes,"face, people"
+241,241.png,63,241.9,103,335.5,Yes,Yes,Yes,Yes,"face, people"
+242,242.png,70,249.9,103,342.6,Yes,Yes,Yes,Yes,"face, object, people"
+243,243.png,69,256.2,120,253.5,Yes,Yes,Yes,Yes,"object, people group"
+244,244.png,74,198.9,115,269.4,Yes,Yes,Yes,Yes,"face, people, people background"
+245,245.png,55,246.6,119,304.7,Yes,Yes,Yes,Yes,text
+246,246.png,64,213.7,95,440.6,Yes,Yes,Yes,Yes,face
+247,247.png,80,226.3,125,286.8,Yes,Yes,Yes,Yes,"building, object"
+248,248.png,60,229.2,117,349.4,Yes,Yes,Yes,Yes,"face, hand, people group"
+249,249.png,44,223.5,116,339.2,Yes,Yes,Yes,Yes,animal
+250,250.png,100,234.2,118,271.3,Yes,Yes,Yes,Yes,
+251,251.png,92,264.6,142,248.8,Yes,Yes,Yes,Yes,
+252,252.png,71,232.7,104,277.4,Yes,Yes,Yes,Yes,face
+253,253.png,82,232.6,141,318.1,Yes,Yes,Yes,Yes,"building, object, train"
+254,254.png,48,175.0,105,341.5,Yes,Yes,Yes,Yes,"face, people group"
+255,255.png,43,232.8,119,249.2,Yes,Yes,Yes,Yes,"people, text"
+256,256.png,51,242.2,125,280.5,Yes,Yes,Yes,Yes,"face, people"
+257,257.png,63,241.1,115,272.4,Yes,Yes,Yes,Yes,"face, people group"
+258,258.png,78,187.5,135,320.9,Yes,Yes,Yes,Yes,
+259,259.png,65,188.5,112,322.1,Yes,Yes,Yes,Yes,"face, hand, people"
+260,260.png,55,215.7,121,271.7,Yes,Yes,Yes,Yes,face
+261,261.png,69,245.2,115,454.9,Yes,Yes,Yes,Yes,face
+262,262.png,75,221.9,83,483.8,Yes,Yes,Yes,Yes,"face, people"
+263,263.png,81,285.5,98,380.0,Yes,Yes,Yes,Yes,animal
+264,264.png,92,274.9,140,262.0,Yes,Yes,Yes,Yes,
+265,265.png,96,241.3,136,249.2,Yes,Yes,Yes,Yes,"object, people, people group"
+266,266.png,60,235.7,141,265.0,Yes,Yes,Yes,Yes,"face, people"
+267,267.png,47,176.4,130,273.6,Yes,Yes,Yes,Yes,"face, people, people background"
+268,268.png,59,221.6,124,324.6,Yes,Yes,Yes,Yes,animal
+269,269.png,81,206.0,93,403.7,Yes,Yes,Yes,Yes,face
+270,270.png,78,232.1,126,320.5,Yes,Yes,Yes,Yes,"object, people, people group"
+271,271.png,63,178.7,141,228.4,Yes,Yes,Yes,Yes,car
+272,272.png,47,207.0,108,312.4,Yes,Yes,Yes,Yes,"face, object, people"
+273,273.png,75,201.3,119,287.1,Yes,Yes,Yes,Yes,"hand, people"
+274,274.png,84,261.6,145,267.0,Yes,Yes,Yes,Yes,"building, people group"
+275,275.png,80,195.6,127,299.4,Yes,Yes,Yes,Yes,object
+276,276.png,70,235.2,148,235.3,Yes,Yes,Yes,Yes,object
+277,277.png,68,219.0,126,330.4,Yes,Yes,Yes,Yes,object
+278,278.png,65,235.9,140,262.6,Yes,Yes,Yes,Yes,object
+279,279.png,61,268.9,122,269.6,Yes,Yes,Yes,Yes,"object, people, people background, text"
+280,280.png,71,294.3,144,248.7,Yes,Yes,Yes,Yes,"car, plant"
+281,281.png,79,220.0,131,277.2,Yes,Yes,Yes,Yes,"building, car, people"
+282,282.png,98,222.8,88,438.9,Yes,Yes,Yes,Yes,"face, people, text"
+283,283.png,135,229.5,111,333.8,Yes,Yes,Yes,Yes,"people, people group, train"
+284,284.png,115,205.9,106,322.5,Yes,Yes,Yes,Yes,"face, people"
+285,285.png,69,205.6,96,366.7,Yes,Yes,Yes,Yes,"face, hand, people"
+286,286.png,63,201.0,95,301.1,Yes,Yes,Yes,Yes,animal
+287,287.png,89,166.2,94,375.1,Yes,Yes,Yes,Yes,"face, hand, people"
+288,288.png,119,257.0,112,300.8,Yes,Yes,Yes,Yes,object
+289,289.png,99,187.7,81,405.8,Yes,Yes,Yes,Yes,"face, hand, people"
+290,290.png,76,225.8,116,288.0,Yes,Yes,Yes,Yes,"face, people, people group"
+291,291.png,66,192.7,102,377.2,Yes,Yes,Yes,Yes,"face, people"
+292,292.png,75,173.8,110,330.1,Yes,Yes,Yes,Yes,"face, people"
+293,293.png,86,228.9,92,469.6,Yes,Yes,Yes,Yes,building
+294,294.png,72,213.6,113,295.5,Yes,Yes,Yes,Yes,"face, people group"
+295,295.png,68,249.8,111,363.7,Yes,Yes,Yes,Yes,"hand, people"
+296,296.png,84,215.3,119,250.9,Yes,Yes,Yes,Yes,"face, hand, people"
+297,297.png,122,213.0,133,284.7,Yes,Yes,Yes,Yes,"face, people"
+298,298.png,82,163.2,109,303.0,Yes,Yes,Yes,Yes,face
+299,299.png,100,373.9,106,301.5,Yes,Yes,Yes,Yes,"object, people"
+300,300.png,97,206.3,110,275.3,Yes,Yes,Yes,Yes,

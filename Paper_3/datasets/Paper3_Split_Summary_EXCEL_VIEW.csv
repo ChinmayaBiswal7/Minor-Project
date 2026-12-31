@@ -1,0 +1,5 @@
+Split,Autistic,Non_Autistic,Total,Paper_Claim
+train,1327,1327,2654,2654
+valid,40,40,80,80
+test,140,140,280,280
+TOTAL,1507,1507,3014,3014

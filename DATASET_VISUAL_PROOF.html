@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASD Research Papers — Visual Dataset Proof</title>
+<style>
+  :root { --bg:#f5f7fb; --card:#fff; --ink:#1a2233; --muted:#5a667a; --accent:#2563eb; --ok:#15803d; --warn:#b45309; --border:#dce3ef; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Segoe UI, system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  header { background:#0f172a; color:#fff; padding:28px 32px; }
+  header h1 { margin:0 0 6px; font-size:24px; }
+  header p { margin:0; color:#cbd5e1; font-size:14px; }
+  nav { background:#fff; border-bottom:1px solid var(--border); padding:10px 32px; position:sticky; top:0; z-index:10; display:flex; gap:18px; flex-wrap:wrap; }
+  nav a { text-decoration:none; color:var(--accent); font-weight:600; font-size:14px; }
+  main { max-width:1280px; margin:24px auto; padding:0 20px 60px; }
+  .summary-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:16px; margin-bottom:28px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; box-shadow:0 2px 6px rgba(15,23,42,.04); margin-bottom:22px; }
+  .card h2 { margin:0 0 8px; font-size:20px; }
+  .card h3 { margin:20px 0 8px; font-size:16px; color:#1e3a8a; border-bottom:1px solid var(--border); padding-bottom:4px; }
+  .badge { display:inline-block; padding:3px 9px; border-radius:99px; font-size:12px; font-weight:600; background:#e0e7ff; color:#1e40af; margin-right:6px; }
+  .badge.ok { background:#dcfce7; color:var(--ok); }
+  .badge.warn { background:#fef3c7; color:var(--warn); }
+  .meta { font-size:13px; color:var(--muted); margin:6px 0 12px; }
+  .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:8px; margin:8px 0 16px; }
+  table { width:100%; border-collapse:collapse; font-size:12px; white-space:nowrap; }
+  th, td { padding:6px 9px; border-bottom:1px solid #e8edf5; text-align:left; }
+  th { background:#f1f5f9; font-weight:600; color:#0f172a; position:sticky; top:0; }
+  tr:hover td { background:#f8fafc; }
+  .img-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(185px, 1fr)); gap:12px; margin:12px 0; }
+  .img-card { background:#f8fafc; border:1px solid var(--border); border-radius:8px; overflow:hidden; text-align:center; }
+  .img-card img { width:100%; height:170px; object-fit:cover; display:block; background:#000; }
+  .img-card .cap { padding:6px 8px; font-size:11px; color:#334155; }
+  .bar-row { display:flex; align-items:center; gap:10px; margin:6px 0; font-size:13px; }
+  .bar-track { flex:1; height:18px; background:#e2e8f0; border-radius:6px; overflow:hidden; display:flex; }
+  .bar-yes { background:#2563eb; color:#fff; font-size:11px; text-align:center; line-height:18px; }
+  .bar-no { background:#64748b; color:#fff; font-size:11px; text-align:center; line-height:18px; }
+  .callout { background:#fffbeb; border-left:4px solid #f59e0b; padding:10px 14px; border-radius:6px; font-size:13px; margin:10px 0; }
+  .callout.blue { background:#eff6ff; border-left-color:#2563eb; }
+  code { background:#eef2f7; padding:1px 5px; border-radius:4px; font-size:12px; }
+  .btn { display:inline-block; padding:6px 12px; background:var(--accent); color:#fff; text-decoration:none; border-radius:6px; font-size:13px; font-weight:600; margin-right:8px; margin-top:6px; }
+  .two-col { display:grid; grid-template-columns:repeat(auto-fit, minmax(420px, 1fr)); gap:16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Autism Spectrum Disorder (ASD) — Visual Dataset Proof & Verification</h1>
+  <p>Open directly from <code>c:\D FOLDER\Projects\papers\</code> to visually verify all 3 papers (&le; 7 pages each) and their downloaded public datasets.</p>
+</header>
+<nav>
+  <a href="#overview">Overview</a>
+  <a href="#paper1">Paper 1 (Tabular ML / FL)</a>
+  <a href="#paper2">Paper 2 (Eye-Tracking Images)</a>
+  <a href="#paper3">Paper 3 (Facial Images)</a>
+</nav>
+<main>
+
+<section id="overview" class="summary-grid">
+  <div class="card">
+    <span class="badge">4 Pages</span><span class="badge ok">100% Complete</span>
+    <h2>Paper 1: SVCFL (2023)</h2>
+    <p class="meta">Federated Learning + SVC on 4 public tabular screening datasets (UCI &amp; Kaggle).</p>
+    <p><strong>Best Result:</strong> Accuracy <strong>99%</strong>, Precision <strong>99%</strong></p>
+    <a class="btn" href="Paper_1/Paper1_SVCFL_Federated_ML_4pages.pdf">Open PDF</a>
+    <a class="btn" href="#paper1">View Data</a>
+  </div>
+  <div class="card">
+    <span class="badge">6 Pages</span><span class="badge ok">300/300 Complete</span>
+    <h2>Paper 2: Eye Gaze Transforms (2025)</h2>
+    <p class="meta">GoogLeNet / AlexNet + CWT &amp; FFT on Saliency4ASD eye-tracking dataset (Zenodo).</p>
+    <p><strong>Best Result:</strong> Accuracy <strong>85.00%</strong>, Precision <strong>86.21%</strong> (Fig. 8)</p>
+    <a class="btn" href="Paper_2/Paper2_EyeGaze_ImageTransforms_6pages.pdf">Open PDF</a>
+    <a class="btn" href="#paper2">View Images</a>
+  </div>
+  <div class="card">
+    <span class="badge">7 Pages</span><span class="badge ok">Exact Split Match</span>
+    <h2>Paper 3: YOLOv26s Facial (2023/2026)</h2>
+    <p class="meta">YOLOv26s-cls transfer learning on Kaggle Autism Facial Image Dataset (GitHub mirror).</p>
+    <p><strong>Best Result:</strong> Accuracy <strong>92.86%</strong>, Precision <strong>92.25%</strong></p>
+    <a class="btn" href="Paper_3/Paper3_YOLOv26s_Facial_ASD_7pages.pdf">Open PDF</a>
+    <a class="btn" href="#paper3">View Faces</a>
+  </div>
+</section>
+
+<!-- PAPER 1 -->
+<section id="paper1" class="card">
+  <span class="badge">Paper 1</span><span class="badge ok">4 Public Tabular Datasets</span>
+  <h2>Paper 1 Datasets — Tabular ASD Screening (AQ-10 / Q-CHAT-10)</h2>
+  <p class="meta">Paper: <a href="Paper_1/Paper1_SVCFL_Federated_ML_4pages.pdf">Paper1_SVCFL_Federated_ML_4pages.pdf</a> &middot; Folder: <code>Paper_1/datasets/</code> &middot; Total size: <strong>0.36 MB</strong></p>
+
+  <h3>Class Distribution Bars (Actual Counts on Disk)</h3>
+  <div class="bar-row"><div style="width:210px"><strong>1A UCI Children</strong> (292 rows)</div><div class="bar-track"><div class="bar-yes" style="width:48.3%">YES: 141</div><div class="bar-no" style="width:51.7%">NO: 151</div></div></div>
+  <div class="bar-row"><div style="width:210px"><strong>1B Kaggle Toddler</strong> (1,054 rows)</div><div class="bar-track"><div class="bar-yes" style="width:69.1%">Yes: 728</div><div class="bar-no" style="width:30.9%">No: 326</div></div></div>
+  <div class="bar-row"><div style="width:210px"><strong>1C UCI Adult</strong> (704 rows)</div><div class="bar-track"><div class="bar-yes" style="width:26.8%">YES: 189</div><div class="bar-no" style="width:73.2%">NO: 515</div></div></div>
+  <div class="bar-row"><div style="width:210px"><strong>1D Kaggle Adult</strong> (704 rows)</div><div class="bar-track"><div class="bar-yes" style="width:26.8%">YES: 189</div><div class="bar-no" style="width:73.2%">NO: 515</div></div></div>
+
+  <p class="callout"><strong>Real outlier proof found (Row #53 in 1C & 1D):</strong> age = <code>383</code> (impossible human age), gender = <code>f</code>, result = <code>1</code>, Class/ASD = <code>NO</code>.</p>
+  <div class="callout blue"><strong>Proof of Paper's Claims:</strong> Children combined = <code>292 + 1,054 = 1,346 rows</code> (exact match to Table 1!). Adults combined = <code>704 + 704 = 1,408 rows</code> (paper writes 1,404). All <strong>704 rows</strong> in 1C (UCI Adult) and 1D (Kaggle Adult) are exact duplicates after formatting normalization. Rule check: <strong>100% of rows</strong> in 1A/1C/1D have <code>Class=YES</code> iff <code>result &gt; 6</code>; <strong>100% of rows</strong> in 1B have <code>Class=Yes</code> iff <code>Qchat-10-Score &gt; 3</code>.</div>
+
+  <h3>1A. UCI Children (ID 419) — First 8 of 292 rows</h3>
+  <div class="table-wrap"><table><thead><tr><th>A1_Score</th><th>A2_Score</th><th>A3_Score</th><th>A4_Score</th><th>A5_Score</th><th>A6_Score</th><th>A7_Score</th><th>A8_Score</th><th>A9_Score</th><th>A10_Score</th><th>age</th><th>gender</th><th>ethnicity</th><th>jundice</th><th>austim</th><th>contry_of_res</th><th>used_app_before</th><th>result</th><th>age_desc</th><th>relation</th><th>Class/ASD</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>6</td><td>m</td><td>Others</td><td>no</td><td>no</td><td>Jordan</td><td>no</td><td>5</td><td>&#x27;4-11 years&#x27;</td><td>Parent</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>6</td><td>m</td><td>&#x27;Middle Eastern &#x27;</td><td>no</td><td>no</td><td>Jordan</td><td>no</td><td>5</td><td>&#x27;4-11 years&#x27;</td><td>Parent</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>6</td><td>m</td><td>?</td><td>no</td><td>no</td><td>Jordan</td><td>yes</td><td>5</td><td>&#x27;4-11 years&#x27;</td><td>?</td><td>NO</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>5</td><td>f</td><td>?</td><td>yes</td><td>no</td><td>Jordan</td><td>no</td><td>4</td><td>&#x27;4-11 years&#x27;</td><td>?</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>5</td><td>m</td><td>Others</td><td>yes</td><td>no</td><td>&#x27;United States&#x27;</td><td>no</td><td>10</td><td>&#x27;4-11 years&#x27;</td><td>Parent</td><td>YES</td></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>4</td><td>m</td><td>?</td><td>no</td><td>yes</td><td>Egypt</td><td>no</td><td>5</td><td>&#x27;4-11 years&#x27;</td><td>?</td><td>NO</td></tr><tr><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>5</td><td>m</td><td>White-European</td><td>no</td><td>no</td><td>&#x27;United Kingdom&#x27;</td><td>no</td><td>7</td><td>&#x27;4-11 years&#x27;</td><td>Parent</td><td>YES</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>5</td><td>f</td><td>&#x27;Middle Eastern &#x27;</td><td>no</td><td>no</td><td>Bahrain</td><td>no</td><td>8</td><td>&#x27;4-11 years&#x27;</td><td>Parent</td><td>YES</td></tr></tbody></table></div>
+  <h3>1B. Kaggle Toddler — First 8 of 1,054 rows</h3>
+  <div class="table-wrap"><table><thead><tr><th>Case_No</th><th>A1</th><th>A2</th><th>A3</th><th>A4</th><th>A5</th><th>A6</th><th>A7</th><th>A8</th><th>A9</th><th>A10</th><th>Age_Mons</th><th>Qchat-10-Score</th><th>Sex</th><th>Ethnicity</th><th>Jaundice</th><th>Family_mem_with_ASD</th><th>Who completed the test</th><th>Class/ASD Traits </th></tr></thead><tbody><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>28</td><td>3</td><td>f</td><td>middle eastern</td><td>yes</td><td>no</td><td>family member</td><td>No</td></tr><tr><td>2</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>36</td><td>4</td><td>m</td><td>White European</td><td>yes</td><td>no</td><td>family member</td><td>Yes</td></tr><tr><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>36</td><td>4</td><td>m</td><td>middle eastern</td><td>yes</td><td>no</td><td>family member</td><td>Yes</td></tr><tr><td>4</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>24</td><td>10</td><td>m</td><td>Hispanic</td><td>no</td><td>no</td><td>family member</td><td>Yes</td></tr><tr><td>5</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>20</td><td>9</td><td>f</td><td>White European</td><td>no</td><td>yes</td><td>family member</td><td>Yes</td></tr><tr><td>6</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>21</td><td>8</td><td>m</td><td>black</td><td>no</td><td>no</td><td>family member</td><td>Yes</td></tr><tr><td>7</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>33</td><td>5</td><td>m</td><td>asian</td><td>yes</td><td>no</td><td>family member</td><td>Yes</td></tr><tr><td>8</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>33</td><td>6</td><td>m</td><td>asian</td><td>yes</td><td>no</td><td>family member</td><td>Yes</td></tr></tbody></table></div>
+  <h3>1C. UCI Adult (ID 426) — First 8 of 704 rows</h3>
+  <div class="table-wrap"><table><thead><tr><th>A1_Score</th><th>A2_Score</th><th>A3_Score</th><th>A4_Score</th><th>A5_Score</th><th>A6_Score</th><th>A7_Score</th><th>A8_Score</th><th>A9_Score</th><th>A10_Score</th><th>age</th><th>gender</th><th>ethnicity</th><th>jundice</th><th>austim</th><th>contry_of_res</th><th>used_app_before</th><th>result</th><th>age_desc</th><th>relation</th><th>Class/ASD</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>26</td><td>f</td><td>White-European</td><td>no</td><td>no</td><td>&#x27;United States&#x27;</td><td>no</td><td>6</td><td>&#x27;18 and more&#x27;</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>24</td><td>m</td><td>Latino</td><td>no</td><td>yes</td><td>Brazil</td><td>no</td><td>5</td><td>&#x27;18 and more&#x27;</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>27</td><td>m</td><td>Latino</td><td>yes</td><td>yes</td><td>Spain</td><td>no</td><td>8</td><td>&#x27;18 and more&#x27;</td><td>Parent</td><td>YES</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>35</td><td>f</td><td>White-European</td><td>no</td><td>yes</td><td>&#x27;United States&#x27;</td><td>no</td><td>6</td><td>&#x27;18 and more&#x27;</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>40</td><td>f</td><td>?</td><td>no</td><td>no</td><td>Egypt</td><td>no</td><td>2</td><td>&#x27;18 and more&#x27;</td><td>?</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>36</td><td>m</td><td>Others</td><td>yes</td><td>no</td><td>&#x27;United States&#x27;</td><td>no</td><td>9</td><td>&#x27;18 and more&#x27;</td><td>Self</td><td>YES</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>17</td><td>f</td><td>Black</td><td>no</td><td>no</td><td>&#x27;United States&#x27;</td><td>no</td><td>2</td><td>&#x27;18 and more&#x27;</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>64</td><td>m</td><td>White-European</td><td>no</td><td>no</td><td>&#x27;New Zealand&#x27;</td><td>no</td><td>5</td><td>&#x27;18 and more&#x27;</td><td>Parent</td><td>NO</td></tr></tbody></table></div>
+  <h3>1D. Kaggle Adult (mirror of 1C) — First 8 of 704 rows</h3>
+  <div class="table-wrap"><table><thead><tr><th>A1_Score</th><th>A2_Score</th><th>A3_Score</th><th>A4_Score</th><th>A5_Score</th><th>A6_Score</th><th>A7_Score</th><th>A8_Score</th><th>A9_Score</th><th>A10_Score</th><th>age</th><th>gender</th><th>ethnicity</th><th>jundice</th><th>austim</th><th>contry_of_res</th><th>used_app_before</th><th>result</th><th>age_desc</th><th>relation</th><th>Class/ASD</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>26.0</td><td>f</td><td>White-European</td><td>no</td><td>no</td><td>United States</td><td>no</td><td>6.0</td><td>18 and more</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>24.0</td><td>m</td><td>Latino</td><td>no</td><td>yes</td><td>Brazil</td><td>no</td><td>5.0</td><td>18 and more</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>27.0</td><td>m</td><td>Latino</td><td>yes</td><td>yes</td><td>Spain</td><td>no</td><td>8.0</td><td>18 and more</td><td>Parent</td><td>YES</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>35.0</td><td>f</td><td>White-European</td><td>no</td><td>yes</td><td>United States</td><td>no</td><td>6.0</td><td>18 and more</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>40.0</td><td>f</td><td>?</td><td>no</td><td>no</td><td>Egypt</td><td>no</td><td>2.0</td><td>18 and more</td><td>?</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>36.0</td><td>m</td><td>Others</td><td>yes</td><td>no</td><td>United States</td><td>no</td><td>9.0</td><td>18 and more</td><td>Self</td><td>YES</td></tr><tr><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>17.0</td><td>f</td><td>Black</td><td>no</td><td>no</td><td>United States</td><td>no</td><td>2.0</td><td>18 and more</td><td>Self</td><td>NO</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>64.0</td><td>m</td><td>White-European</td><td>no</td><td>no</td><td>New Zealand</td><td>no</td><td>5.0</td><td>18 and more</td><td>Parent</td><td>NO</td></tr></tbody></table></div>
+</section>
+
+<!-- PAPER 2 -->
+<section id="paper2" class="card">
+  <span class="badge">Paper 2</span><span class="badge ok">Saliency4ASD Eye-Tracking (800.08 MB)</span>
+  <h2>Paper 2 Dataset — Saliency4ASD (Stimulus, Fixation Maps, Heat Maps &amp; Scanpaths)</h2>
+  <p class="meta">Paper: <a href="Paper_2/Paper2_EyeGaze_ImageTransforms_6pages.pdf">Paper2_EyeGaze_ImageTransforms_6pages.pdf</a> &middot; Official DOI: <a href="https://doi.org/10.5281/zenodo.2647418">10.5281/zenodo.2647418</a> &middot; All 9 image/txt folders verified <strong>300/300 files</strong>.</p>
+  <div class="img-grid">
+    <div class="img-card"><img src="Paper_2/datasets/2A_Saliency4ASD/Saliency4ASD/TrainingData/Images/100.png" alt="Stimulus Image (Images/100.png)"><div class="cap">Stimulus Image (Images/100.png)<br><code>100.png</code></div></div><div class="img-card"><img src="Paper_2/datasets/2A_Saliency4ASD/Saliency4ASD/TrainingData/ASD_FixMaps/100_s.png" alt="ASD Fixation Map (ASD_FixMaps)"><div class="cap">ASD Fixation Map (ASD_FixMaps)<br><code>100_s.png</code></div></div><div class="img-card"><img src="Paper_2/datasets/2A_Saliency4ASD/Saliency4ASD/TrainingData/TD_FixMaps/100_s.png" alt="TD Fixation Map (TD_FixMaps)"><div class="cap">TD Fixation Map (TD_FixMaps)<br><code>100_s.png</code></div></div><div class="img-card"><img src="Paper_2/datasets/2A_Saliency4ASD/Saliency4ASD/AdditionalData/ASD_HeatMaps/100_h.png" alt="ASD Heat Map (ASD_HeatMaps)"><div class="cap">ASD Heat Map (ASD_HeatMaps)<br><code>100_h.png</code></div></div><div class="img-card"><img src="Paper_2/datasets/2A_Saliency4ASD/Saliency4ASD/AdditionalData/TD_HeatMaps/100_h.png" alt="TD Heat Map (TD_HeatMaps)"><div class="cap">TD Heat Map (TD_HeatMaps)<br><code>100_h.png</code></div></div><div class="img-card"><img src="Paper_2/datasets/2A_Saliency4ASD/Saliency4ASD/AdditionalData/ASD_FixPts/100_f.png" alt="ASD Fixation Points (ASD_FixPts)"><div class="cap">ASD Fixation Points (ASD_FixPts)<br><code>100_f.png</code></div></div><div class="img-card"><img src="Paper_2/datasets/2A_Saliency4ASD/Saliency4ASD/AdditionalData/TD_FixPts/100_f.png" alt="TD Fixation Points (TD_FixPts)"><div class="cap">TD Fixation Points (TD_FixPts)<br><code>100_f.png</code></div></div>
+  </div>
+  <div class="two-col">
+    <div>
+      <h3>Raw ASD Scanpath Sample (<code>ASD_scanpath_100.txt</code>)</h3>
+      <p class="meta">Columns: <code>Idx</code> (fixation order, resets per child), <code>x</code>, <code>y</code> (pixel coords), <code>duration</code> (ms)</p>
+      <div class="table-wrap"><table><thead><tr><th>Idx</th><th>x</th><th>y</th><th>duration (ms)</th></tr></thead><tbody><tr><td>0</td><td>363</td><td>364</td><td>92</td></tr><tr><td>1</td><td>344</td><td>403</td><td>125</td></tr><tr><td>2</td><td>498</td><td>377</td><td>491</td></tr><tr><td>3</td><td>479</td><td>434</td><td>7371</td></tr><tr><td>0</td><td>490</td><td>433</td><td>8</td></tr><tr><td>1</td><td>463</td><td>404</td><td>8</td></tr><tr><td>2</td><td>449</td><td>408</td><td>1016</td></tr><tr><td>3</td><td>407</td><td>380</td><td>416</td></tr><tr><td>4</td><td>456</td><td>410</td><td>600</td></tr><tr><td>0</td><td>428</td><td>585</td><td>141</td></tr></tbody></table></div>
+    </div>
+    <div>
+      <h3>Raw TD Scanpath Sample (<code>TD_scanpath_100.txt</code>)</h3>
+      <p class="meta">Notice longer, steadier fixations vs ASD sample above for the same image #100.</p>
+      <div class="table-wrap"><table><thead><tr><th>Idx</th><th>x</th><th>y</th><th>duration (ms)</th></tr></thead><tbody><tr><td>0</td><td>682</td><td>487</td><td>1424</td></tr><tr><td>1</td><td>554</td><td>321</td><td>1424</td></tr><tr><td>2</td><td>487</td><td>383</td><td>266</td></tr><tr><td>3</td><td>473</td><td>445</td><td>725</td></tr><tr><td>4</td><td>387</td><td>533</td><td>699</td></tr><tr><td>5</td><td>362</td><td>588</td><td>50</td></tr><tr><td>6</td><td>423</td><td>412</td><td>467</td></tr><tr><td>7</td><td>797</td><td>497</td><td>275</td></tr><tr><td>0</td><td>975</td><td>359</td><td>416</td></tr><tr><td>1</td><td>847</td><td>193</td><td>416</td></tr></tbody></table></div>
+    </div>
+  </div>
+  <h3>Bounding-Box Annotations Sample (<code>ImageAnnotations.csv</code> — 924 rows, 15 labels)</h3>
+  <div class="table-wrap"><table><thead><tr><th>Image</th><th>x1</th><th>y1</th><th>x2</th><th>y2</th><th>Label</th></tr></thead><tbody><tr><td>1.png</td><td>92</td><td>162</td><td>152</td><td>235</td><td>face</td></tr><tr><td>1.png</td><td>67</td><td>158</td><td>194</td><td>327</td><td>people</td></tr><tr><td>10.png</td><td>250</td><td>81</td><td>376</td><td>233</td><td>face</td></tr><tr><td>10.png</td><td>196</td><td>75</td><td>453</td><td>365</td><td>people</td></tr><tr><td>10.png</td><td>397</td><td>51</td><td>461</td><td>190</td><td>people background</td></tr><tr><td>10.png</td><td>449</td><td>9</td><td>509</td><td>312</td><td>people background</td></tr><tr><td>10.png</td><td>42</td><td>31</td><td>262</td><td>150</td><td>text</td></tr><tr><td>10.png</td><td>291</td><td>219</td><td>452</td><td>297</td><td>hand</td></tr></tbody></table></div>
+</section>
+
+<!-- PAPER 3 -->
+<section id="paper3" class="card">
+  <span class="badge">Paper 3</span><span class="badge ok">Kaggle Autism Facial Images (GitHub Mirror)</span>
+  <h2>Paper 3 Dataset — Facial Image Classification (Exact Split: 2,654 / 80 / 280 = 3,014)</h2>
+  <p class="meta">Paper: <a href="Paper_3/Paper3_YOLOv26s_Facial_ASD_7pages.pdf">Paper3_YOLOv26s_Facial_ASD_7pages.pdf</a> &middot; Source: <a href="https://github.com/mm909/Kaggle-Autism">github.com/mm909/Kaggle-Autism</a></p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Folder</th><th>Autistic</th><th>Non_Autistic</th><th>Total</th><th>Matches Paper?</th></tr></thead>
+      <tbody>
+        <tr><td><code>data/train/</code></td><td>1327</td><td>1327</td><td><strong>2654</strong></td><td>Yes (Paper: 2,654 = 1,327 + 1,327)</td></tr>
+        <tr><td><code>data/valid/</code></td><td>40</td><td>40</td><td><strong>80</strong></td><td>Yes (Paper: 80)</td></tr>
+        <tr><td><code>data/test/</code></td><td>140</td><td>140</td><td><strong>280</strong></td><td>Yes (Paper: 280)</td></tr>
+        <tr><td><code>data/consolidated/</code></td><td>1507</td><td>1507</td><td><strong>3014</strong></td><td>Yes (Paper: 3,014 total)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Sample Images — <code>data/train/Autistic/</code> (6 of 1,327)</h3>
+  <div class="img-grid"><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Autistic/0001.jpg" alt="Autistic"><div class="cap"><strong>Autistic</strong><br><code>0001.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Autistic/0222.jpg" alt="Autistic"><div class="cap"><strong>Autistic</strong><br><code>0222.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Autistic/0443.jpg" alt="Autistic"><div class="cap"><strong>Autistic</strong><br><code>0443.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Autistic/0664.jpg" alt="Autistic"><div class="cap"><strong>Autistic</strong><br><code>0664.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Autistic/0885.jpg" alt="Autistic"><div class="cap"><strong>Autistic</strong><br><code>0885.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Autistic/1106.jpg" alt="Autistic"><div class="cap"><strong>Autistic</strong><br><code>1106.jpg</code></div></div></div>
+
+  <h3>Sample Images — <code>data/train/Non_Autistic/</code> (6 of 1,327)</h3>
+  <div class="img-grid"><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Non_Autistic/0001.jpg" alt="Non_Autistic"><div class="cap"><strong>Non_Autistic</strong><br><code>0001.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Non_Autistic/0222.jpg" alt="Non_Autistic"><div class="cap"><strong>Non_Autistic</strong><br><code>0222.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Non_Autistic/0443.jpg" alt="Non_Autistic"><div class="cap"><strong>Non_Autistic</strong><br><code>0443.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Non_Autistic/0664.jpg" alt="Non_Autistic"><div class="cap"><strong>Non_Autistic</strong><br><code>0664.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Non_Autistic/0885.jpg" alt="Non_Autistic"><div class="cap"><strong>Non_Autistic</strong><br><code>0885.jpg</code></div></div><div class="img-card"><img src="Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/data/train/Non_Autistic/1106.jpg" alt="Non_Autistic"><div class="cap"><strong>Non_Autistic</strong><br><code>1106.jpg</code></div></div></div>
+</section>
+
+</main>
+</body>
+</html>

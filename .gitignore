@@ -1,0 +1,9 @@
+# Internal local skill notice logs
+.licenses/
+
+# Large / restricted raw datasets (download links are in README.md)
+# - Paper 2 Saliency4ASD (800 MB): UsageAgreement.txt prohibits third-party redistribution
+Paper_2/datasets/2A_Saliency4ASD/
+
+# - Paper 3 Kaggle-Autism (285 MB, nested .git repo): public mirror at https://github.com/mm909/Kaggle-Autism
+Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/
