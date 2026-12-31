@@ -81,6 +81,18 @@ Three verified **≤ 7 page** research papers on **Autism Spectrum Disorder (ASD
   - `Paper3_Split_Summary_EXCEL_VIEW.csv` (4 rows — exact split verification: `2,654 / 80 / 280 = 3,014`)
   - `Paper3_All_Images_EXCEL_VIEW.csv` (3,014 rows — `Split, Class, Filename, Format, Width_px, Height_px, Size_KB, Relative_Path`)
 
+### Paper 3 Implementation (Ready to Run — Exact Paper Setup)
+- **Script:** [`Paper_3/implementation/train_yolov26s_asd.py`](Paper_3/implementation/train_yolov26s_asd.py)
+- **Google Colab T4 GPU Notebook (recommended, ~5–8 min):** [`Paper_3/implementation/Paper3_YOLOv26s_Autism_Colab.ipynb`](Paper_3/implementation/Paper3_YOLOv26s_Autism_Colab.ipynb)
+- **Exact Paper 3 settings copied:** `yolo26s-cls.pt`, `192×192`, `100 epochs`, `batch=32`, `AdamW`, `lr0=0.0008`, `weight_decay=0.0008`, `cos_lr=True`, `warmup_epochs=3`, `RandAugment`, `erasing=0.4`, `fliplr=0.5`, `translate=0.1`, `scale=0.5`, `hsv=(0.015, 0.7, 0.4)`, `mosaic=mixup=cutmix=dropout=0.0`.
+- **Generates:** `metrics_summary.json` (Accuracy, Precision, Recall, F1 vs. paper claims), `confusion_matrix_test.png`, `tsne_test_embeddings.png`, and `sample_predictions.png`.
+- **How to run locally:**
+  ```bash
+  cd Paper_3/implementation
+  pip install --upgrade ultralytics scikit-learn matplotlib
+  python train_yolov26s_asd.py --epochs 100 --batch 32
+  ```
+
 ---
 
 ## Local Verification Viewer

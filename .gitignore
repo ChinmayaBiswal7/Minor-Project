@@ -13,3 +13,8 @@ Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/models/
 Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/reference/
 Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/*.py
 Paper_3/datasets/3A_Kaggle_Autism_Facial_Images/.gitattributes
+
+# Paper 3 implementation generated scratch folders / weights
+Paper_3/implementation/yolo_dataset/
+Paper_3/implementation/runs/
+Paper_3/implementation/*.pt
